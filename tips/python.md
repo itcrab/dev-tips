@@ -1,5 +1,10 @@
 # Python tips
 
+### Windows 11/10: one line installer build deps for building C++ libs in Python (like in `uv sync`):
+```
+winget install -e --id Microsoft.VisualStudio.BuildTools --override "--quiet --wait --norestart --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"
+```
+
 ### Update in `uv.lock` only one package
 ```
 uv lock --upgrade-package package_name
