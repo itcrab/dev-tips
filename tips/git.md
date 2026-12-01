@@ -30,6 +30,9 @@ git config --global gpg.ssh.allowedSignersFile ~/.ssh/allowed_signers
 
 # After it you must copy `id_ed25519.pub` into your GitHub account:
 # `Settings` -> `SSH and GPG keys` -> `New SHH key` (Authentication and Signing Keys).
+
+# if you on commit got error like this: `error: No private key found for "~/.ssh/id_ed25519"
+git config --global gpg.ssh.program "C:/Windows/System32/OpenSSH/ssh-keygen.exe"
 ```
 
 ### Drop last commit with the option to re-commit the changes it contained
