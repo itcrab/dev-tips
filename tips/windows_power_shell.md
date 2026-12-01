@@ -1,5 +1,11 @@
 # PowerShell tips
 
+### Clear all commands history (*be careful!)
+```PowerShell
+Clear-History
+Remove-Item (Get-PSReadLineOption).HistorySavePath -ErrorAction SilentlyContinue
+```
+
 ### Set aliases for commands in PS
 ```PowerShell
 # on PathNotFound we can create file with aliases like this:
