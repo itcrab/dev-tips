@@ -14,7 +14,6 @@ Tips for developers
 [Linux](tips/linux.md) $\quad$
 [MySQL](tips/mysql.md) $\quad$
 [PostgreSQL](tips/postgresql.md) $\quad$
-[PowerShell](tips/power-shell.md) $\quad$
 [Python](tips/python.md)
 
 [RabbitMQ](tips/rabbitmq.md) $\quad$
