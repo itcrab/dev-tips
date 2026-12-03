@@ -1,5 +1,11 @@
 # PowerShell tips
 
+### Set new default path for newly opened Windows Terminal instances with PS
+```
+notepad $PROFILE
+>>> Set-Location "D:\Path\To\New\Base\Directory"
+```
+
 ### Clear all commands history (*be careful!)
 ```PowerShell
 Clear-History
